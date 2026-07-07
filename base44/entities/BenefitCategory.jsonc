@@ -1,0 +1,52 @@
+{
+  "name": "BenefitCategory",
+  "type": "object",
+  "properties": {
+    "title_ar": {
+      "type": "string",
+      "description": "Benefit category title in Arabic"
+    },
+    "title_en": {
+      "type": "string",
+      "description": "Benefit category title in English"
+    },
+    "description_ar": {
+      "type": "string",
+      "description": "Benefit description in Arabic"
+    },
+    "description_en": {
+      "type": "string",
+      "description": "Benefit description in English"
+    },
+    "icon": {
+      "type": "string",
+      "description": "Lucide icon name"
+    },
+    "sort_order": {
+      "type": "number",
+      "description": "Display order"
+    }
+  },
+  "required": [
+    "title_ar",
+    "icon"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {},
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
