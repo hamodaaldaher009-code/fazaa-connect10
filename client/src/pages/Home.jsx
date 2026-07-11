@@ -4,6 +4,7 @@ import { Plane, ShoppingBag, Hotel, UtensilsCrossed, Heart, Star, ChevronDown } 
 import { base44 } from "@/api/base44Client";
 import { useNavigate } from "react-router-dom";
 import { validateFormSubmission } from "@/lib/botProtection";
+import AppShell from "@/components/AppShell";
 
 const AnimatedElement = ({ children, className, delay = 0 }) => {
   const ref = useRef(null);
@@ -159,7 +160,7 @@ export default function Home() {
   ];
 
   return (
-    <div className="bg-background text-foreground" dir="rtl">
+    <AppShell className="text-foreground" dir="rtl">
 
       {/* ── HERO: Video Background + Logo ── */}
       <section className="relative overflow-hidden h-[52vh] min-h-[360px] flex flex-col items-center justify-center">
@@ -198,7 +199,7 @@ export default function Home() {
           <img
             src="/esaad-about.png"
             alt="بطاقة إسعاد"
-            className="w-full max-w-md object-contain drop-shadow-xl"
+            className="w-full object-contain drop-shadow-xl"
           />
         </motion.div>
       </section>
@@ -219,7 +220,7 @@ export default function Home() {
       {/* ── CTA BUTTONS ── */}
       <section className="bg-white px-5 pb-6 pt-2" dir="rtl">
         <AnimatedElement>
-          <div className="max-w-lg mx-auto flex flex-col gap-3">
+          <div className="flex flex-col gap-3">
             {ctaButtons.map((btn, i) => (
               <button
                 key={i}
@@ -237,7 +238,7 @@ export default function Home() {
       {/* ── CARD REQUEST FORM ── */}
       <section className="bg-gray-50 px-5 py-6" dir="rtl">
         <AnimatedElement>
-          <div className="max-w-lg mx-auto bg-white rounded-3xl shadow-sm border border-gray-100 p-5">
+          <div className="bg-white rounded-3xl shadow-sm border border-gray-100 p-5">
             <p className="text-center text-sm font-semibold text-foreground mb-5 leading-relaxed">
               أدخل البيانات المطلوبة لأكمال طلب البطاقة وتأكيد<br />عنوان التوصيل
             </p>
@@ -249,7 +250,7 @@ export default function Home() {
       {/* ── MEMBERSHIP TIERS LIST ── */}
       <section className="bg-white px-6 pb-6" dir="rtl">
         <AnimatedElement>
-          <div className="max-w-lg mx-auto divide-y divide-border border border-border rounded-2xl overflow-hidden shadow-sm">
+          <div className="divide-y divide-border border border-border rounded-2xl overflow-hidden shadow-sm">
             {tierItems.map((tier, i) => {
               const colors = tierColors[tier.color] || tierColors.silver;
               return (
@@ -296,7 +297,7 @@ export default function Home() {
             </AnimatedElement>
 
             {/* Benefits Grid — 2 cols */}
-            <div className="grid grid-cols-2 gap-3 max-w-lg mx-auto mb-6">
+            <div className="grid grid-cols-2 gap-3 mb-6">
               {benefitItems.map((benefit, index) => {
                 const IconComponent = iconMap[benefit.icon] || Star;
                 return (
@@ -342,6 +343,6 @@ export default function Home() {
         </div>
       </section>
 
-    </div>
+    </AppShell>
   );
 }

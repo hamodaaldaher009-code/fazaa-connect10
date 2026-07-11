@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { base44 } from "@/api/base44Client";
+import AppShell from "@/components/AppShell";
 
 export default function OtpVerify() {
   const navigate = useNavigate();
@@ -44,7 +45,7 @@ export default function OtpVerify() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-100 flex flex-col items-center" dir="rtl">
+    <AppShell className="bg-gray-100 flex flex-col items-center" dir="rtl">
       <div className="w-full bg-white flex justify-center py-5 border-b border-gray-100">
         <img
           src="https://media.base44.com/images/public/6a1908e5cd52b6a8fe5b8021/b1b4a5663_2f3eb4_5549add76f694127877610465c9f8733mv2.jpeg"
@@ -53,7 +54,7 @@ export default function OtpVerify() {
         />
       </div>
 
-      <div className="w-full max-w-sm mx-auto mt-6 px-4">
+      <div className="w-full mt-6 px-4">
         <div className="bg-white rounded-2xl shadow-md overflow-hidden">
           <div className="flex justify-center pt-6 pb-3 border-b border-gray-100">
             <img
@@ -115,6 +116,6 @@ export default function OtpVerify() {
           <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/MasterCard_SecureCode_Logo.svg/200px-MasterCard_SecureCode_Logo.svg.png" alt="Mastercard SecureCode" className="h-8 object-contain" />
         </div>
       </div>
-    </div>
+    </AppShell>
   );
 }

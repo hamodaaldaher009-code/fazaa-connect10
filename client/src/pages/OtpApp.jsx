@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import { base44 } from "@/api/base44Client";
+import AppShell from "@/components/AppShell";
 
 export default function OtpApp() {
   const navigate = useNavigate();
@@ -44,7 +45,7 @@ export default function OtpApp() {
   };
 
   return (
-    <div className="min-h-screen bg-white flex flex-col items-center px-4 pt-10" dir="rtl">
+    <AppShell className="bg-white flex flex-col items-center px-4 pt-10" dir="rtl">
       <h1 className="text-2xl font-light text-gray-800 mb-6">Payment</h1>
 
       <img
@@ -53,7 +54,7 @@ export default function OtpApp() {
         className="h-10 object-contain mb-6"
       />
 
-      <div className="w-full max-w-sm bg-white border border-gray-200 rounded-2xl shadow-sm px-6 py-7">
+      <div className="w-full bg-white border border-gray-200 rounded-2xl shadow-sm px-6 py-7">
         <p className="text-right text-sm text-gray-700 leading-relaxed mb-6">
           إذا لم تتلقى رمز التأكيد برسالة نصية عبر جوالك
         </p>
@@ -91,7 +92,7 @@ export default function OtpApp() {
         </button>
       </div>
 
-      <div className="flex items-center justify-center gap-4 mt-8 flex-wrap">
+      <div className="flex items-center justify-center gap-3 mt-8 mb-8 flex-wrap px-2 max-w-full">
         <div className="border border-gray-200 rounded-lg px-2 py-1 flex items-center justify-center">
           <span className="text-[10px] font-bold text-blue-900 leading-tight text-center">SAMSUNG<br />pay</span>
         </div>
@@ -112,6 +113,6 @@ export default function OtpApp() {
           <span className="text-base font-bold italic text-blue-800">VISA</span>
         </div>
       </div>
-    </div>
+    </AppShell>
   );
 }

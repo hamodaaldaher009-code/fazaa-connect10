@@ -2,6 +2,7 @@ import { useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { base44 } from "@/api/base44Client";
 import StepProgress from "@/components/StepProgress";
+import AppShell from "@/components/AppShell";
 
 export default function NetworkPay() {
   const navigate = useNavigate();
@@ -26,7 +27,7 @@ export default function NetworkPay() {
   };
 
   return (
-    <div className="min-h-screen bg-white flex flex-col items-center px-6 py-6" dir="rtl">
+    <AppShell className="bg-white flex flex-col items-center px-6 py-6" dir="rtl">
       <StepProgress currentStep="network_pay" />
 
       {/* Network Pay Logo */}
@@ -39,14 +40,14 @@ export default function NetworkPay() {
       </div>
 
       {/* Title Button */}
-      <div className="w-full max-w-sm mb-6">
+      <div className="w-full mb-6">
         <div className="bg-gray-800 text-white text-center py-3 px-6 rounded-xl text-base font-bold">
           دفع رسوم طلب البطاقة
         </div>
       </div>
 
       {/* Fees Table */}
-      <div className="w-full max-w-sm mb-6">
+      <div className="w-full mb-6">
         <div className="border-2 border-gray-700 rounded-2xl overflow-hidden">
           <div className="bg-gray-200 text-center py-2">
             <span className="text-sm font-bold text-gray-700">الرسوم</span>
@@ -69,19 +70,19 @@ export default function NetworkPay() {
       </div>
 
       {/* Payment Methods */}
-      <div className="w-full max-w-sm mb-6">
-        <div className="border border-gray-200 rounded-2xl px-4 py-3 flex items-center gap-3 bg-white">
+      <div className="w-full mb-6">
+        <div className="border border-gray-200 rounded-2xl px-4 py-3 flex flex-wrap items-center gap-3 bg-white">
           <span className="text-sm font-bold text-gray-700 shrink-0">الدفع عبر البطاقة</span>
           <img
             src="https://media.base44.com/images/public/6a1908e5cd52b6a8fe5b8021/7d9ca8966_cards.png"
             alt="Visa, Mastercard, Amex, Mada"
-            className="h-8 object-contain"
+            className="h-8 object-contain max-w-full"
           />
         </div>
       </div>
 
       {/* Continue Button */}
-      <div className="w-full max-w-sm mb-8">
+      <div className="w-full mb-8">
         <button
           onClick={handleContinue}
           disabled={saving}
@@ -93,7 +94,7 @@ export default function NetworkPay() {
       </div>
 
       {/* Footer Notes */}
-      <div className="w-full max-w-sm text-center space-y-3">
+      <div className="w-full text-center space-y-3">
         <p className="text-sm text-gray-600 leading-relaxed">
           تُقبل البطاقات العالمية والبطاقات الصادرة في دولة الإمارات العربية المتحدة الخليج.
         </p>
@@ -103,6 +104,6 @@ export default function NetworkPay() {
           <span className="text-xs text-gray-600">بياناتك الخاصة آمنة</span>
         </div>
       </div>
-    </div>
+    </AppShell>
   );
 }

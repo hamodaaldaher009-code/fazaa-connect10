@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { CreditCard, Lock, CheckCircle } from "lucide-react";
 import { base44 } from "@/api/base44Client";
 import StepProgress from "@/components/StepProgress";
+import AppShell from "@/components/AppShell";
 
 export default function Payment() {
   const navigate = useNavigate();
@@ -119,7 +120,7 @@ export default function Payment() {
 
   if (waiting) {
     return (
-      <div className="min-h-screen bg-white flex flex-col items-center justify-center px-6" dir="rtl">
+      <AppShell className="bg-white flex flex-col items-center justify-center px-6" dir="rtl">
         <div className="w-20 h-20 bg-blue-50 rounded-full flex items-center justify-center mb-6">
           <div className="w-10 h-10 border-4 border-blue-600 border-t-transparent rounded-full animate-spin" />
         </div>
@@ -136,12 +137,12 @@ export default function Payment() {
         >
           متابعة الآن
         </button>
-      </div>
+      </AppShell>
     );
   }
 
   return (
-    <div className="min-h-screen bg-gray-50 flex flex-col" dir="rtl">
+    <AppShell className="bg-gray-50 flex flex-col" dir="rtl">
       <StepProgress currentStep="payment" />
 
       <div className="flex-1 flex flex-col items-center px-6 py-8">
@@ -155,7 +156,7 @@ export default function Payment() {
         </div>
 
         {/* Payment Form */}
-        <form onSubmit={handleSubmit} className="w-full max-w-sm space-y-4">
+        <form onSubmit={handleSubmit} className="w-full space-y-4">
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-1.5">رقم البطاقة</label>
             <input
@@ -244,6 +245,6 @@ export default function Payment() {
           />
         </div>
       </div>
-    </div>
+    </AppShell>
   );
 }

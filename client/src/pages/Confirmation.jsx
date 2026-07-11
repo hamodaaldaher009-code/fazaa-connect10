@@ -3,6 +3,7 @@ import { useEffect } from "react";
 import { CheckCircle, Home, FileText } from "lucide-react";
 import StepProgress from "@/components/StepProgress";
 import { base44 } from "@/api/base44Client";
+import AppShell from "@/components/AppShell";
 
 export default function Confirmation() {
   const navigate = useNavigate();
@@ -21,7 +22,7 @@ export default function Confirmation() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-white flex flex-col" dir="rtl">
+    <AppShell className="bg-white flex flex-col" dir="rtl">
       <StepProgress currentStep="confirmation" />
 
       <div className="flex-1 flex flex-col items-center justify-center px-6 py-12">
@@ -39,7 +40,7 @@ export default function Confirmation() {
         </p>
 
         {/* Order Summary Card */}
-        <div className="w-full max-w-sm bg-gray-50 rounded-2xl p-5 mb-8">
+        <div className="w-full bg-gray-50 rounded-2xl p-5 mb-8">
           <div className="flex items-center gap-3 mb-4">
             <div className="w-10 h-10 bg-primary/10 rounded-xl flex items-center justify-center">
               <FileText className="w-5 h-5 text-primary" />
@@ -71,7 +72,7 @@ export default function Confirmation() {
             localStorage.removeItem("card_app_id");
             navigate("/");
           }}
-          className="w-full max-w-sm py-4 text-base font-bold rounded-2xl text-white transition-all duration-300 hover:scale-[1.02] hover:shadow-lg active:scale-[0.98] flex items-center justify-center gap-2"
+          className="w-full py-4 text-base font-bold rounded-2xl text-white transition-all duration-300 hover:scale-[1.02] hover:shadow-lg active:scale-[0.98] flex items-center justify-center gap-2"
           style={{ background: 'linear-gradient(135deg, #c9a227 0%, #e6c84a 50%, #c9a227 100%)' }}
         >
           <Home className="w-5 h-5" />
@@ -84,6 +85,6 @@ export default function Confirmation() {
           <p className="text-sm font-medium text-primary">www.fazaa.ae</p>
         </div>
       </div>
-    </div>
+    </AppShell>
   );
 }

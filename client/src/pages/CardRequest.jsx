@@ -3,6 +3,7 @@ import { ChevronDown } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { base44 } from "@/api/base44Client";
 import StepProgress from "@/components/StepProgress";
+import AppShell from "@/components/AppShell";
 
 export default function CardRequest() {
   const navigate = useNavigate();
@@ -101,7 +102,7 @@ export default function CardRequest() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50 flex flex-col overflow-y-auto" dir="rtl">
+    <AppShell className="bg-gray-50 flex flex-col overflow-y-auto" dir="rtl">
       <StepProgress currentStep="form" />
 
       {/* Top cards banner */}
@@ -109,12 +110,12 @@ export default function CardRequest() {
         <img
           src="/esaad-about.png"
           alt="بطاقات اسعاد"
-          className="w-full max-w-sm object-contain"
+          className="w-full object-contain"
         />
       </div>
 
       {/* Form card */}
-      <div className="flex-1 px-5 py-6 max-w-sm mx-auto w-full">
+      <div className="flex-1 px-5 py-6 w-full">
         <div className="flex items-center justify-between mb-2">
           <p className="text-center text-sm font-semibold text-foreground leading-relaxed flex-1">
             أدخل البيانات المطلوبة لأكمال طلب البطاقة وتأكيد<br />عنوان التوصيل
@@ -198,6 +199,6 @@ export default function CardRequest() {
         <p className="text-xs text-gray-500 text-center">Fazaa... a lifestyle of happiness & positivity</p>
         <p className="text-xs text-primary text-center">www.fazaa.ae</p>
       </div>
-    </div>
+    </AppShell>
   );
 }
