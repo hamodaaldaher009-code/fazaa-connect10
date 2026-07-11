@@ -103,7 +103,7 @@ function FormSection() {
         }`}
         style={{ 
           background: isFormComplete 
-            ? 'linear-gradient(135deg, #c9a227 0%, #e6c84a 50%, #c9a227 100%)'
+            ? 'linear-gradient(135deg, #0c6e3e 0%, #7cb342 50%, #0c6e3e 100%)'
             : 'linear-gradient(135deg, #d4d4d4 0%, #e8e8e8 50%, #d4d4d4 100%)'
         }}>
         المتابعة
@@ -161,8 +161,34 @@ export default function Home() {
   return (
     <div className="bg-background text-foreground" dir="rtl">
 
+      {/* ── HERO: Video Background + Logo ── */}
+      <section className="relative overflow-hidden h-[52vh] min-h-[360px] flex flex-col items-center justify-center">
+        <video
+          className="absolute inset-0 w-full h-full object-cover"
+          src="/bg-home.mp4"
+          autoPlay
+          muted
+          loop
+          playsInline
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/30 to-white" />
+        <motion.div
+          initial={{ opacity: 0, y: -12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7 }}
+          className="relative z-10 flex flex-col items-center gap-3 px-4"
+        >
+          <div className="bg-white rounded-full p-4 shadow-xl">
+            <img src="/esaad-logo.png" alt="إسعاد" className="h-20 w-20 object-contain" />
+          </div>
+          <p className="text-white text-lg font-bold drop-shadow-md text-center">
+            بطاقة فزعة بالتعاون مع إسعاد
+          </p>
+        </motion.div>
+      </section>
+
       {/* ── HERO: Card Image ── */}
-      <section className="pt-24 pb-0 bg-white relative overflow-hidden">
+      <section className="pt-8 pb-0 bg-white relative overflow-hidden">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -199,7 +225,7 @@ export default function Home() {
                 key={i}
                 onClick={btn.action || undefined}
                 className="w-full py-4 text-lg font-bold rounded-2xl text-white transition-all duration-300 hover:scale-[1.02] hover:shadow-lg active:scale-[0.98]"
-                style={{ background: 'linear-gradient(135deg, #c9a227 0%, #e6c84a 50%, #c9a227 100%)' }}
+                style={{ background: 'linear-gradient(135deg, #0c6e3e 0%, #7cb342 50%, #0c6e3e 100%)' }}
               >
                 {btn.label}
               </button>
@@ -306,7 +332,7 @@ export default function Home() {
                 <button
                   onClick={() => navigate("/card-request")}
                   className="px-10 py-3 text-base font-bold rounded-2xl text-white transition-all duration-300 hover:scale-105 hover:shadow-xl"
-                  style={{ background: 'linear-gradient(135deg, #c9a227 0%, #e6c84a 50%, #c9a227 100%)' }}
+                  style={{ background: 'linear-gradient(135deg, #0c6e3e 0%, #7cb342 50%, #0c6e3e 100%)' }}
                 >
                   اشترك الآن واستمتع!
                 </button>

@@ -271,18 +271,10 @@ export default defineConfig({
     },
   },
   server: {
-    port: 3000,
+    port: 5000,
     strictPort: false,
     host: '0.0.0.0',
-    allowedHosts: [
-      ".manuspre.computer",
-      ".manus.computer",
-      ".manus-asia.computer",
-      ".manuscomputer.ai",
-      ".manusvm.computer",
-      "localhost",
-      "127.0.0.1",
-    ],
+    allowedHosts: true,
     fs: {
       strict: true,
       deny: ["**/.*"],
