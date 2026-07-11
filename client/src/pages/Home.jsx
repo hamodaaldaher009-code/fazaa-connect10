@@ -152,7 +152,7 @@ export default function Home() {
   };
 
   const ctaButtons = [
-    { label: "التسجيل في فزعه", action: startNewApplication },
+    { label: "التسجيل في اسعاد", action: startNewApplication },
     { label: "طلب بطاقة الأسرة", action: startNewApplication },
     { label: "طلب بطاقة للمقيمين", action: startNewApplication },
     { label: "طلب توصيل بطاقة", action: startNewApplication },

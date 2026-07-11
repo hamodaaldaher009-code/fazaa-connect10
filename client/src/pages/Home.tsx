@@ -72,7 +72,7 @@ export default function Home() {
                 size="lg"
                 className="bg-amber-500 hover:bg-amber-600 text-white h-14 text-lg w-full"
               >
-                التسجيل في فزعه
+                التسجيل في اسعاد
               </Button>
             </Link>
             <Link href="/card-request">
