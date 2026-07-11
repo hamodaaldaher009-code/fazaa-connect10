@@ -40,7 +40,7 @@ export default function Home() {
             <div className="w-10 h-10 bg-gradient-to-br from-amber-400 to-amber-600 rounded-lg flex items-center justify-center text-white font-bold">
               F
             </div>
-            <h1 className="text-xl font-bold text-gray-900">فزعة</h1>
+            <h1 className="text-xl font-bold text-gray-900">اسعاد</h1>
           </div>
           <nav className="flex gap-4">
             <Link href="/login">
@@ -61,7 +61,7 @@ export default function Home() {
               🇦🇪✨ بطاقة مميّزة للمواطنين والمقيمين
             </h2>
             <p className="text-xl text-gray-600 mb-8">
-              بطاقة فزعة لكل الأسر الإماراتية مربوطة بعدد الأبناء
+              بطاقة اسعاد لكل الأسر الإماراتية مربوطة بعدد الأبناء
             </p>
           </div>
 
@@ -243,7 +243,7 @@ export default function Home() {
       <section className="py-16 px-4 bg-gradient-to-r from-amber-500 to-amber-600 text-white">
         <div className="container mx-auto max-w-4xl">
           <h3 className="text-3xl font-bold mb-12 text-center">
-            مزايا وعروض بطاقة فزعة
+            مزايا وعروض بطاقة اسعاد
           </h3>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -275,7 +275,7 @@ export default function Home() {
               <div className="text-3xl">🍽️</div>
               <div>
                 <h4 className="font-bold mb-2">مطاعم وكافيهات</h4>
-                <p className="text-amber-50">خصومات في مطاعم وكافيهات على منصة فزعة</p>
+                <p className="text-amber-50">خصومات في مطاعم وكافيهات على منصة اسعاد</p>
               </div>
             </div>
 
@@ -305,7 +305,7 @@ export default function Home() {
             اشترك الآن واستمتع!
           </h3>
           <p className="text-lg text-gray-600 mb-8">
-            احصل على بطاقة فزعة واستمتع بمزايا وعروض حصرية لك ولعائلتك
+            احصل على بطاقة اسعاد واستمتع بمزايا وعروض حصرية لك ولعائلتك
           </p>
           <Link href="/register">
             <Button
@@ -321,7 +321,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="bg-gray-900 text-gray-300 py-8 px-4">
         <div className="container mx-auto text-center">
-          <p>&copy; 2026 فزعة - جميع الحقوق محفوظة</p>
+          <p>&copy; 2026 اسعاد - جميع الحقوق محفوظة</p>
         </div>
       </footer>
     </div>

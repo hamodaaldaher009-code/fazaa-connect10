@@ -30,7 +30,7 @@ function LoginGate({ onLogin }) {
         <div className="flex justify-center mb-6">
           <div className="w-12 h-12 rounded-full bg-blue-500 flex items-center justify-center text-xl font-bold text-white">F</div>
         </div>
-        <h2 className="text-white text-center text-lg font-bold mb-6">فزعة — لوحة التحكم</h2>
+        <h2 className="text-white text-center text-lg font-bold mb-6">اسعاد — لوحة التحكم</h2>
         <form onSubmit={handleSubmit} className="space-y-4">
           <input
             type="email"
@@ -333,7 +333,7 @@ export default function AdminDashboard() {
         <div className="px-4 py-3 bg-[#1c2733] border-b border-[#232e3c] flex items-center gap-3">
           <div className="w-9 h-9 rounded-full bg-blue-500 flex items-center justify-center text-sm font-bold">F</div>
           <div>
-            <p className="font-bold text-sm">فزعة — لوحة التحكم</p>
+            <p className="font-bold text-sm">اسعاد — لوحة التحكم</p>
             <p className="text-xs text-green-400">{appOnlineCount} متصل الآن • {visitorCount} زائر</p>
           </div>
           <div className="mr-auto flex items-center gap-2">

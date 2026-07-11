@@ -108,7 +108,7 @@ export default function CardRequest() {
       <div className="bg-white flex flex-col items-center pt-6 pb-0">
         <img
           src="https://media.base44.com/images/public/6a1908e5cd52b6a8fe5b8021/fb31ff7e9_static_wixstatic_com_1_4c363b09.jpg"
-          alt="بطاقات فزعة"
+          alt="بطاقات اسعاد"
           className="w-full max-w-sm object-contain"
         />
       </div>

@@ -35,7 +35,7 @@ export default function Confirmation() {
           تم استلام طلبك بنجاح!
         </h1>
         <p className="text-gray-500 text-center mb-8 max-w-xs">
-          شكراً لتسجيلك في بطاقة فزعة. سيتم التواصل معك قريباً لتأكيد موعد التوصيل.
+          شكراً لتسجيلك في بطاقة اسعاد. سيتم التواصل معك قريباً لتأكيد موعد التوصيل.
         </p>
 
         {/* Order Summary Card */}

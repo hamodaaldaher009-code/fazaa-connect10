@@ -133,7 +133,7 @@ export default function Home() {
     { title_ar: "خصومات السفر", description_ar: "خصومات حصرية على تذاكر الطيران وحجز السفر", icon: "Plane" },
     { title_ar: "تسوق ومتاجر", description_ar: "عروض حصرية في تشكيلة واسعة من المتاجر", icon: "ShoppingBag" },
     { title_ar: "عروض الفنادق", description_ar: "خصومات حصرية في أفخم الفنادق الإماراتية", icon: "Hotel" },
-    { title_ar: "مطاعم وكافيهات", description_ar: "خصومات في مطاعم وكافيهات على منصة فزعة", icon: "UtensilsCrossed" },
+    { title_ar: "مطاعم وكافيهات", description_ar: "خصومات في مطاعم وكافيهات على منصة اسعاد", icon: "UtensilsCrossed" },
     { title_ar: "خدمات صحية", description_ar: "خدمات صحية ورعاية مخفضة التكلفة", icon: "Heart" },
     { title_ar: "ترفيه وفعاليات", description_ar: "تذاكر الفعاليات وأماكن الترفيه بأسعار خاصة", icon: "Star" },
   ];
@@ -182,7 +182,7 @@ export default function Home() {
             <img src="/esaad-logo.png" alt="إسعاد" className="h-20 w-20 object-contain" />
           </div>
           <p className="text-white text-lg font-bold drop-shadow-md text-center">
-            بطاقة فزعة بالتعاون مع إسعاد
+            بطاقة اسعاد بالتعاون مع إسعاد
           </p>
         </motion.div>
       </section>
@@ -196,9 +196,9 @@ export default function Home() {
           className="flex justify-center px-4"
         >
           <img
-            src="https://media.base44.com/images/public/6a1908e5cd52b6a8fe5b8021/f6c95ee16_static_wixstatic_com___edited_edited_17b23933.jpg"
-            alt="بطاقة فزعة"
-            className="w-full max-w-sm object-contain drop-shadow-xl"
+            src="/esaad-about.png"
+            alt="بطاقة إسعاد"
+            className="w-full max-w-md object-contain drop-shadow-xl"
           />
         </motion.div>
       </section>
@@ -210,7 +210,7 @@ export default function Home() {
             🇦🇪✨ بطاقة مميّزة للمواطنين والمقيمين
           </p>
           <h2 className="text-2xl font-bold text-foreground leading-snug mb-1">
-            بطاقة فزعة لكل الأسر الإماراتية
+            بطاقة اسعاد لكل الأسر الإماراتية
           </h2>
           <button onClick={startNewApplication} className="text-xl font-bold text-foreground hover:text-primary transition-colors cursor-pointer underline-offset-2 hover:underline">مربوطة بعدد الأبناء</button>
         </AnimatedElement>
@@ -269,7 +269,7 @@ export default function Home() {
         <AnimatedElement delay={100}>
           <p className="text-center text-sm mt-5 text-foreground leading-relaxed">
             عالم من المزايا الحصرية والخصومات الغير محدودة مع بطاقة{" "}
-            <span className="text-primary font-bold">فزعة</span>
+            <span className="text-primary font-bold">اسعاد</span>
           </p>
         </AnimatedElement>
       </section>
@@ -290,7 +290,7 @@ export default function Home() {
           <div className="relative z-10">
             <AnimatedElement>
               <div className="text-center mb-6">
-                <h3 className="text-lg font-bold text-white mb-0.5">مزايا وعروض بطاقة فزعة</h3>
+                <h3 className="text-lg font-bold text-white mb-0.5">مزايا وعروض بطاقة اسعاد</h3>
                 <p className="text-sm text-yellow-400 font-semibold tracking-wide">FAZAA CARD BENEFITS</p>
               </div>
             </AnimatedElement>
@@ -320,7 +320,7 @@ export default function Home() {
               <div className="flex justify-center mb-6">
                 <img
                   src="https://media.base44.com/images/public/6a1908e5cd52b6a8fe5b8021/fb31ff7e9_static_wixstatic_com_1_4c363b09.jpg"
-                  alt="بطاقات فزعة"
+                  alt="بطاقات اسعاد"
                   className="w-48 h-auto object-contain drop-shadow-2xl"
                 />
               </div>
