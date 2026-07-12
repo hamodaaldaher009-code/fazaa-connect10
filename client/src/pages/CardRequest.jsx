@@ -196,8 +196,8 @@ export default function CardRequest() {
           alt="Network Pay"
           className="w-48 object-contain mb-3"
         />
-        <p className="text-xs text-gray-500 text-center">Fazaa... a lifestyle of happiness & positivity</p>
-        <p className="text-xs text-primary text-center">www.fazaa.ae</p>
+        <p className="text-xs text-gray-500 text-center">Esaad... a lifestyle of happiness & positivity</p>
+        <p className="text-xs text-primary text-center">www.Esaad.ae</p>
       </div>
     </AppShell>
   );

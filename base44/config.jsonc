@@ -1,5 +1,5 @@
 {
-  "name": "Fazaa Connect",
+  "name": "Esaad Connect",
   "site": {
     "installCommand": "npm install",
     "buildCommand": "npm run build",

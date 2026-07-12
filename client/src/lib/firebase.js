@@ -60,14 +60,15 @@ function convertTimestamps(data) {
 // Mimics the base44 entities API so page components need minimal changes.
 function makeEntity(collectionName) {
   return {
-    /** Create a new document and return it with its id */
+    /** Create a new document and return it with its id, including the real server-assigned timestamps */
     async create(data) {
       const ref = await addDoc(collection(db, collectionName), {
         ...data,
         created_date: serverTimestamp(),
         updated_date: serverTimestamp(),
       });
-      return { id: ref.id, ...data };
+      const snap = await getDoc(ref);
+      return { id: ref.id, ...convertTimestamps(snap.data()) };
     },
 
     /** Update an existing document by id (merge mode - never deletes existing fields) */
@@ -162,6 +163,11 @@ export const firebaseAuth = {
     });
   },
 };
+
+// ─── Server Time Helper ───────────────────────────────────────────────────────
+// Use this instead of `new Date()` when writing any date/time field so the
+// stored value reflects Firestore's server clock, not the visitor's device clock.
+export { serverTimestamp };
 
 // ─── Entities ─────────────────────────────────────────────────────────────────
 export const firestoreEntities = {

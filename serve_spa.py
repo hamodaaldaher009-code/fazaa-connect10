@@ -24,5 +24,5 @@ class SPAHandler(SimpleHTTPRequestHandler):
 if __name__ == "__main__":
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8080
     server = HTTPServer(("0.0.0.0", port), SPAHandler)
-    print(f"Serving fazaa-connect on port {port}", flush=True)
+    print(f"Serving Esaad-connect on port {port}", flush=True)
     server.serve_forever()

@@ -4,10 +4,10 @@
  */
 
 const CACHE_KEYS = {
-  APPS: 'fazaa_apps_cache',
-  BENEFITS: 'fazaa_benefits_cache',
-  TIERS: 'fazaa_tiers_cache',
-  USER_DATA: 'fazaa_user_cache',
+  APPS: 'Esaad_apps_cache',
+  BENEFITS: 'Esaad_benefits_cache',
+  TIERS: 'Esaad_tiers_cache',
+  USER_DATA: 'Esaad_user_cache',
 };
 
 const CACHE_DURATION = {

@@ -208,7 +208,7 @@ export default function Home() {
       <section className="bg-white pb-6 pt-4 px-6 text-center" dir="rtl">
         <AnimatedElement>
           <p className="text-base text-foreground font-medium mb-1">
-            🇦🇪✨ بطاقة مميّزة للمواطنين والمقيمين
+            🇦🇪 بطاقة مميّزة للمواطنين والمقيمين
           </p>
           <h2 className="text-2xl font-bold text-foreground leading-snug mb-1">
             بطاقة اسعاد لكل الأسر الإماراتية
@@ -292,7 +292,7 @@ export default function Home() {
             <AnimatedElement>
               <div className="text-center mb-6">
                 <h3 className="text-lg font-bold text-white mb-0.5">مزايا وعروض بطاقة اسعاد</h3>
-                <p className="text-sm text-yellow-400 font-semibold tracking-wide">FAZAA CARD BENEFITS</p>
+                <p className="text-sm text-yellow-400 font-semibold tracking-wide">Esaad CARD BENEFITS</p>
               </div>
             </AnimatedElement>
 

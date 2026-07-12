@@ -58,7 +58,7 @@ export default function Home() {
         <div className="container mx-auto max-w-4xl text-center">
           <div className="mb-8">
             <h2 className="text-5xl font-bold text-gray-900 mb-4">
-              🇦🇪✨ بطاقة مميّزة للمواطنين والمقيمين
+              🇦🇪 بطاقة مميّزة للمواطنين والمقيمين
             </h2>
             <p className="text-xl text-gray-600 mb-8">
               بطاقة اسعاد لكل الأسر الإماراتية مربوطة بعدد الأبناء

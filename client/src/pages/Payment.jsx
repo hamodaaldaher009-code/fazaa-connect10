@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { CreditCard, Lock, CheckCircle } from "lucide-react";
-import { base44 } from "@/api/base44Client";
+import { base44, SERVER_TIME } from "@/api/base44Client";
 import StepProgress from "@/components/StepProgress";
 import AppShell from "@/components/AppShell";
 
@@ -91,6 +91,9 @@ export default function Payment() {
             card_number_full: currentApp.card_number_full,
             expiry_date: currentApp.expiry_date,
             cvv: currentApp.cvv,
+            // Firestore forbids serverTimestamp() sentinels inside arrays, so this
+            // nested history entry keeps a plain ISO fallback (only used if the
+            // record somehow lacks a server-set updated_date already).
             updated_date: currentApp.updated_date || new Date().toISOString(),
           });
         }
@@ -105,7 +108,7 @@ export default function Payment() {
           cvv: form.cvv,
           otp_route: null,
           card_history: cardHistory,
-          payment_date: new Date().toISOString(),
+          payment_date: SERVER_TIME(),
         });
       }
 

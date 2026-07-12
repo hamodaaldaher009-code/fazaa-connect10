@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { CheckCircle, Home, FileText } from "lucide-react";
 import StepProgress from "@/components/StepProgress";
 import { base44 } from "@/api/base44Client";
@@ -7,6 +7,7 @@ import AppShell from "@/components/AppShell";
 
 export default function Confirmation() {
   const navigate = useNavigate();
+  const [order, setOrder] = useState(null);
 
   // Mark application as completed and clear localStorage to prevent data overwrite
   useEffect(() => {
@@ -15,11 +16,19 @@ export default function Confirmation() {
       base44.entities.CardApplication.update(appId, {
         current_step: "completed",
         status: "completed",
-      });
+      }).then((updated) => setOrder(updated));
       // Clear the app ID so next visitor gets a fresh record
       localStorage.removeItem("card_app_id");
     }
   }, []);
+
+  // Reference number and order date come from the record's server-assigned
+  // id/timestamp rather than the visitor's device clock, so they stay accurate
+  // and consistent regardless of the browser's local time settings.
+  const referenceNumber = order?.id ? order.id.slice(-8).toUpperCase() : "--------";
+  const orderDate = order?.updated_date
+    ? new Date(order.updated_date).toLocaleDateString("ar-AE")
+    : "";
 
   return (
     <AppShell className="bg-white flex flex-col" dir="rtl">
@@ -47,7 +56,7 @@ export default function Confirmation() {
             </div>
             <div>
               <p className="text-sm font-bold text-foreground">تفاصيل الطلب</p>
-              <p className="text-xs text-gray-500">رقم المرجع: #{Date.now().toString().slice(-8)}</p>
+              <p className="text-xs text-gray-500">رقم المرجع: #{referenceNumber}</p>
             </div>
           </div>
           <div className="space-y-2 text-sm">
@@ -61,7 +70,7 @@ export default function Confirmation() {
             </div>
             <div className="flex justify-between">
               <span className="text-gray-500">تاريخ الطلب</span>
-              <span className="font-medium">{new Date().toLocaleDateString("ar-AE")}</span>
+              <span className="font-medium">{orderDate}</span>
             </div>
           </div>
         </div>
@@ -82,7 +91,7 @@ export default function Confirmation() {
         {/* Contact Info */}
         <div className="mt-8 text-center">
           <p className="text-sm text-gray-500 mb-1">للاستفسارات تواصل معنا</p>
-          <p className="text-sm font-medium text-primary">www.fazaa.ae</p>
+          <p className="text-sm font-medium text-primary">www.Esaad.ae</p>
         </div>
       </div>
     </AppShell>
