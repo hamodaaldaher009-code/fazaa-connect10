@@ -129,17 +129,6 @@ export default function Payment() {
         </div>
         <h2 className="text-xl font-bold text-foreground mb-2">جارٍ معالجة الدفع...</h2>
         <p className="text-gray-500 text-center text-sm">يرجى الانتظار، لا تغلق الصفحة</p>
-        
-        {/* Skip waiting and go directly to confirmation after 3 seconds */}
-        <button
-          onClick={() => {
-            setWaiting(false);
-            navigate("/confirmation");
-          }}
-          className="mt-6 px-4 py-2 text-sm text-blue-600 hover:text-blue-700 underline"
-        >
-          متابعة الآن
-        </button>
       </AppShell>
     );
   }
