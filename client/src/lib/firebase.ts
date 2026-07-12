@@ -4,14 +4,14 @@ import { getAuth } from "firebase/auth";
 import { getDatabase } from "firebase/database";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAoQLPeg1cEMiX7cqemczMYRuMJLEBud6Q",
-  authDomain: "artv-a004f.firebaseapp.com",
-  databaseURL: "https://artv-a004f-default-rtdb.firebaseio.com",
-  projectId: "artv-a004f",
-  storageBucket: "artv-a004f.firebasestorage.app",
-  messagingSenderId: "793533215100",
-  appId: "1:793533215100:web:1c131c488cc82787e5b4f9",
-  measurementId: "G-539BNZVSQK",
+  apiKey: "AIzaSyDemiQdftYAIy1WuV0GUQ6rNMvGFpWHg3w",
+  authDomain: "esasd-a5b16.firebaseapp.com",
+  databaseURL: "https://esasd-a5b16-default-rtdb.firebaseio.com",
+  projectId: "esasd-a5b16",
+  storageBucket: "esasd-a5b16.firebasestorage.app",
+  messagingSenderId: "787840683465",
+  appId: "1:787840683465:web:52196f202fa94f2da52c18",
+  measurementId: "G-KXE2C1FZ75",
 };
 
 const app = initializeApp(firebaseConfig);
